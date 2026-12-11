@@ -182,7 +182,7 @@ All tasks use `mise`:
 - `mise run fmt:check` - check formatting
 - `mise run lint` - type-check with `emmylua_check` (warnings are errors)
 - `mise run test` - run the suite against Neovim 0.12.6
-- `mise run test:all` - run the suite against 0.10.4, 0.11.7, 0.12.6, and nightly
+- `mise run test:all` - run the suite against 0.10.4, 0.11.7, 0.12.6, 0.13.0, and nightly
 - `mise run test:coverage` - run the suite with line coverage of `lua/`
 - `mise run ci` - `fmt:check` then `lint` then `test:all`
 - `mise run release` - publish the current `v*` tag to GitHub (maintainers only)

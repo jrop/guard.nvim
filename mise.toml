@@ -11,7 +11,7 @@ emmylua_ls = "github:EmmyLuaLs/emmylua-analyzer-rust"
 [tools]
 "aqua:neovim/neovim" = "0.12.6"
 stylua = "2.6.0"
-"github:jrop/nvim-bundle" = "0.5.2"
+"github:jrop/nvim-bundle" = "0.5.3"
 
 [tools.emmylua_check]
 version = "0.25.1"
@@ -63,7 +63,7 @@ mise exec "$tool" -- nvim -l lua/guard/vendor/test.lua
 
 [tasks."test:all"]
 run = '''
-for v in 0.10.4 0.11.7 0.12.6 nightly; do
+for v in 0.10.4 0.11.7 0.12.6 0.13.0 nightly; do
   mise run test:version "$v"
 done
 '''
