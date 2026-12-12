@@ -14,16 +14,16 @@ running it as the main `nvim -l` script runs the schema generator.
 
 `guard` is meant to travel with the project that uses it, in the same spirit as
 a binary in `node_modules/.bin`, so there is no global install to keep in sync.
-Vendor it with [nvim-bundle](https://github.com/jrop/nvim-bundle#install):
+Vendor it with [nvelope](https://github.com/jrop/nvelope.nvim#install):
 
 ```sh
-nvim-bundle install jrop/guard.nvim guard
+nvl install jrop/guard.nvim guard
 ```
 
 An example of this is a plugin called `myplugin`: the command writes
 `lua/myplugin/vendor/guard.lua`, and records the release it used in
-`nvim-bundle.json`. Append `@<tag>` to the repository to pin another release,
-and run `nvim-bundle update guard` to move to the newest one.
+`nvelope.json`. Append `@<tag>` to the repository to pin another release,
+and run `nvl update guard` to move to the newest one.
 
 The vendored file is both the runtime library and the CLI, and it has args.nvim
 bundled, so no other files are needed.

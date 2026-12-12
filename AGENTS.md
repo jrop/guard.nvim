@@ -42,8 +42,8 @@ nvim -l lua/guard/vendor/test.lua spec/guard_spec.lua --filter 'CLI'
   as third-party code: update it from the upstream release rather than editing
   it in place.
 - **`lua/guard/vendor/test.lua`** - vendored test.nvim runner and assertions,
-  managed by `nvim-bundle install` from `nvim-bundle.json`. Update it with
-  `nvim-bundle update test` rather than editing it in place.
+  managed by `nvl install` from `nvelope.json`. Update it with
+  `nvl update test` rather than editing it in place.
 - **`spec/guard_spec.lua`** - the whole test suite. The library cases build
   guards directly and assert parse results, formatted errors, or generated
   annotations. The CLI cases write a schema tree to a temporary directory, run
@@ -53,7 +53,7 @@ nvim -l lua/guard/vendor/test.lua spec/guard_spec.lua --filter 'CLI'
 
 `mise run release` publishes one file:
 
-- **`guard.lua`** - `lua/guard.lua` bundled with `nvim-bundle --bin`, so the
+- **`guard.lua`** - `lua/guard.lua` bundled with `nvl --bin`, so the
   vendored args.nvim copy is inlined and the file runs as both a CLI and a
   library.
 
