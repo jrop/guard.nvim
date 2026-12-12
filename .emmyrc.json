@@ -19,7 +19,7 @@
       "$VIMRUNTIME"
     ],
     "ignoreGlobs": [
-      "lua/guard/vendor/test.lua"
+      "lua/guard/vendor/github+com/**/guard+nvim@*/**"
     ]
   }
 }
