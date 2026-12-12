@@ -1,12 +1,12 @@
 {
   "dependencies": {
     "args": {
-      "built_with": "0.5.0",
-      "commit": "523ee68e60529e981c1db2117c0a33ca6428d636",
+      "built_with": "0.5.3",
+      "commit": "32d813a720b423e21f23fcf296aa0abbbacab927",
       "entry": "args",
       "kind": "tag",
-      "ref": "v0.1.1",
-      "sha256": "5901ed0316fffec92a311a55087e5cffa3ddbd05ace3daed9c942acc83478653",
+      "ref": "v0.1.2",
+      "sha256": "388e664a0d40946c1341fdcfa4d9259a84102a1355066a9814c95ea5f0af67b7",
       "source": "https://github.com/jrop/args.nvim"
     },
     "test": {
