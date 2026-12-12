@@ -10,12 +10,24 @@
       "source": "https://github.com/jrop/args.nvim"
     },
     "test": {
-      "built_with": "0.5.0",
-      "commit": "f9a9a26c52019a86603972d252d3a5b37ed1f68b",
+      "built_with": "0.5.3",
+      "commit": "7a65c65efc7d3cbb71f284356c08ab843359a631",
+      "dependencies": {
+        "args": {
+          "commit": "523ee68e60529e981c1db2117c0a33ca6428d636",
+          "ref": "v0.1.1",
+          "source": "https://github.com/jrop/args.nvim"
+        },
+        "guard": {
+          "commit": "765b719c33cc8af5901040b1c34a2c278b2675bb",
+          "ref": "v0.2.1",
+          "source": "https://github.com/jrop/guard.nvim"
+        }
+      },
       "entry": "test",
       "kind": "tag",
-      "ref": "v0.4.2",
-      "sha256": "a4a0218cc0710422e2ece172ab2530d8a4243dcfb5645cfbaac06f46d8c420b5",
+      "ref": "v0.4.3",
+      "sha256": "a0c3f715d7a20a108f43fc07d4e42cb4dd9826ad72dabeb415c4eb74782965a3",
       "source": "https://github.com/jrop/test.nvim"
     }
   },
