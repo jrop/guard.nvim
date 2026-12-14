@@ -11,7 +11,7 @@ emmylua_ls = "github:EmmyLuaLs/emmylua-analyzer-rust"
 [tools]
 "aqua:neovim/neovim" = "0.12.6"
 stylua = "2.6.0"
-"github:jrop/nvelope.nvim" = "0.6.1"
+"github:jrop/nvelope.nvim" = "0.6.4"
 
 [tools.emmylua_check]
 version = "0.25.1"
@@ -44,10 +44,17 @@ VIMRUNTIME = { value = "{{ exec(command='nvim --clean --headless +\"lua io.stdou
 [tasks]
 fmt = "stylua ."
 "fmt:check" = "stylua --check ."
-test = "nvim -l lua/guard/vendor/test.lua"
-"test:coverage" = "nvim -l lua/guard/vendor/test.lua --coverage"
+test = { depends = ["installed"], run = "nvim -l lua/guard/vendor/test.lua" }
+"test:coverage" = { depends = ["installed"], run = "nvim -l lua/guard/vendor/test.lua --coverage" }
+
+# git ignores the dev dependencies, so a fresh clone needs `nvl install` before
+# the tasks that use them.
+[tasks.installed]
+hide = true
+run = '[ -f lua/guard/vendor/test.lua ] || { echo "lua/guard/vendor/test.lua is missing: run \`nvl install\`" >&2; exit 1; }'
 
 [tasks."test:version"]
+depends = ["installed"]
 usage = 'arg "<version>"'
 run = '''
 tool="aqua:neovim/neovim@$usage_version"
@@ -69,6 +76,7 @@ done
 '''
 
 [tasks.lint]
+depends = ["installed"]
 # .emmyrc.json loads Neovim's runtime as a type library through $VIMRUNTIME. An
 # editor sets it for its language server, but a shell running `emmylua_check`
 # does not.
